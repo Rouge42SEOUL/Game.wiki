@@ -1,3 +1,4 @@
+- 책임자 : seonhjeo
 - 추후 상황에 따라 업데이트 될 예정입니다
 
 # Player Class
