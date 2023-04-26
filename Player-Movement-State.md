@@ -11,10 +11,10 @@
 
 ---
 
-# Player Movement
+# Player Movement State
 - 이 구조체는 플레이어의 움직임의 종류를 나열하는 열거형 구조체입니다.
 ```
-enum PlayerMovement
+enum PlayerMovementState
 {
     Standing,              // 서있는 상태, 아무것도 안 할 시의 상태
     Walking,               // 걷기 상태
