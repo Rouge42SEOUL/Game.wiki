@@ -15,5 +15,3 @@ string으로 찾을 수 해당 이벤트를 찾을 수 있게 key, value로 저�
 
 # Event class
 다양한 이벤트 클래스들이 상속받을 기반 클래스로 UI창을 띄우고, UI 구성은 자식 클래스에서 구현
-
-# Balcksmith class
