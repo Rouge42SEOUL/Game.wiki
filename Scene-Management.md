@@ -10,7 +10,7 @@
 ## Member Method
 - `BattleStart()` : 전투 씬으로 넘어가는 메서드
 - `GameOver()` : 종료 씬으로 넘어가는 메서드
-- `EventAction(string)` : string으로 들어오는 인자에 해당하는 이벤트를 찾고 해당 이벤트를 실행
+- `EventAction(string)` : string으로 들어오는 인자에 해당하는 이벤트를 찾고 해당 이벤트를 호출
 
 # Event class
-다양한 이벤트 클래스들이 상속받을 기반 클래스로 UI창을 띄우고, UI 구성은 자식 클래스에서 구현
+다양한 이벤트 클래스들이 상속받을 기반 클래스로 UI창을 띄울수 있다. UI 구성은 자식 클래스에서 구현
