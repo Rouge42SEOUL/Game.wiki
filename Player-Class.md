@@ -20,7 +20,7 @@
 - `Animation` : 플레이어의 이동/스킬 등의 애니메이션을 실행해주는 컴포넌트
 
 ## Values(해당 클래스가 갖고 있는 변수들)
-- `private float PlayerSpeed` : 플레이어의 이동속도
+- `float PlayerSpeed` : 플레이어의 이동속도
 - `int AtkPower` : 플레이어의 공격력
 - `int Health` : 플레이어의 체력
 
