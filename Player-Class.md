@@ -13,6 +13,9 @@
 
 ---
 
+![image](https://user-images.githubusercontent.com/42938826/234889361-70ce48b2-ef10-4e2d-a78c-03f73f3591a2.png)
+
+
 # Player Class
 
 ## Components(해당 클래스가 사용하는 유니티 컴포넌트)
