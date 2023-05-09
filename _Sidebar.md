@@ -11,3 +11,6 @@
 
 ## 씬
 - [씬 관리 다이어그램](https://github.com/Rouge42SEOUL/Game/wiki/Scene-Management)
+
+## 기타
+- [깃 커밋 메시지 종류](https://github.com/Rouge42SEOUL/Game/wiki/git-commit-convention)
