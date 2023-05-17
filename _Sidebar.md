@@ -1,10 +1,8 @@
 # 클래스 다이어그램
 
 ## Actor
-- [플레이어와 적의 상태 머신](https://github.com/Rouge42SEOUL/Game/wiki/Actor-State-Machine)
-
-### 플레이어
-- [기본 플레이어 클래스](https://github.com/Rouge42SEOUL/Game/wiki/Player-Class)
+- [액터들의](https://github.com/Rouge42SEOUL/Game/wiki/Actor-State-Machine)
+- [액터 클래스 다이어그램](https://github.com/Rouge42SEOUL/Game/wiki/Player-Class)
 
 ### Enemy
 
